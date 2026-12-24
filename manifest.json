@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Nany \u2014 a cute cat",
+  "version": "2.0.0",
+  "description": "Nany lives on the footer border of every page: she walks, watches your cursor, says cute things, and her kittens follow her around.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "images/cat_nany_idle.png",
+        "images/cat_nany_walk1.png",
+        "images/cat_nany_walk2.png",
+        "images/cat_nany_react.png"
+      ]
+    }
+  ]
+}
